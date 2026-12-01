@@ -1,0 +1,110 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 2232 >>
+stream
+BT
+/F1 10 Tf
+46 756 Td
+14 TL
+/F1 15 Tf
+(NETHAJI K) Tj
+T*
+/F1 9.5 Tf
+(SOC Analyst | Cybersecurity Enthusiast | Software Developer) Tj
+T*
+(Chennai, Tamil Nadu, India | nethajik.mail@gmail.com) Tj
+T*
+(LinkedIn: linkedin.com/in/nethaji7 | GitHub: github.com/Nethajikumar) Tj
+T*
+() Tj
+T*
+(PROFESSIONAL SUMMARY) Tj
+T*
+(Computer Science postgraduate \(MSc CS, 2022 - 2024, CGPA 8.69\) with hands-on) Tj
+T*
+(SOC monitoring and IT operations experience in alert triage, IOC analysis,) Tj
+T*
+(endpoint monitoring, and incident escalation using Splunk and CrowdStrike Falcon.) Tj
+T*
+() Tj
+T*
+(EXPERIENCE) Tj
+T*
+(PFSI Solutions Pvt. Ltd. \(Positka\) - Technical Trainee, IT Operations & Monitoring) Tj
+T*
+(April 2026 - December 2026 | Chennai, Tamil Nadu, India) Tj
+T*
+(- Monitored security alerts across multiple client environments using Splunk & Falcon.) Tj
+T*
+(- Performed IOC checks \(IPs, domains, URLs, file hashes\) and investigated anomalies.) Tj
+T*
+(- Prepared 5-10 false-positive, whitelisting, and detection fine-tuning requests.) Tj
+T*
+(- Analyzed monthly alert volumes and severity trends for client SOC reporting.) Tj
+T*
+(- Coordinated pending-alert follow-ups and escalated CrowdStrike/Zoho Desk issues.) Tj
+T*
+(- Assisted L3 analysts during server-compromise client discussions and KT sessions.) Tj
+T*
+() Tj
+T*
+(EDUCATION) Tj
+T*
+(MSc Computer Science \(2022 - 2024\) | CGPA: 8.69) Tj
+T*
+(SRM Institute of Science and Technology, Kattankulathur, Tamil Nadu, India) Tj
+T*
+(BSc Computer Science \(2019 - 2022\) | CGPA: 7.85) Tj
+T*
+(Muthurangam Government Arts College, Vellore, Tamil Nadu, India) Tj
+T*
+() Tj
+T*
+(TECHNICAL SKILLS) Tj
+T*
+(SIEM & EDR: Splunk Enterprise, CrowdStrike Falcon | Ticketing: Zoho Desk) Tj
+T*
+(SOC & Analysis: Alert Triage, IOC Analysis, Process/Auth Analysis, Escalation) Tj
+T*
+(Concepts & Net: MITRE ATT&CK, Brute Force, Impossible Travel, Kerberos, TCP/IP, DNS) Tj
+T*
+(OS & Dev: Windows, Linux, JavaScript, React.js, HTML, CSS, Java, Python, Git) Tj
+T*
+() Tj
+T*
+(TRAINING & COURSES) Tj
+T*
+(IBM Security Basics | Network Fundamentals | React - Bootcamp) Tj
+T*
+(Front-End Development - Udemy | Java & Python Fundamentals - Great Learning) Tj
+T*
+(Planned Certifications: CompTIA Security+, CCNA) Tj
+T*
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000002524 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2594
+%%EOF
