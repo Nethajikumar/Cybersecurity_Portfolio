@@ -13,7 +13,7 @@ export const profile = {
   linkedinUrl: "https://www.linkedin.com/in/nethaji7/",
   githubUrl: "https://github.com/Nethajikumar",
   resumePath:
-    "https://drive.google.com/file/d/1WhIlzBunavsnEkDNFhDeKd3Gz33Q4qL_/view?usp=drive_link",
+    "https://drive.google.com/file/d/1NbS0VOq2f_ueo5TpeSJ8iUXEogO7_rVp/view?usp=sharing",
   resumeFilename: "Nethaji_K_SOC_Analyst_Resume.pdf",
   // Optional: set VITE_FORMSPREE_ID in .env or replace null with your Formspree form ID (e.g., 'xyzabcde')
   formspreeId: import.meta.env.VITE_FORMSPREE_ID || "",
@@ -34,7 +34,7 @@ export const profile = {
       id: "education",
       label: "Education",
       value: "MSc Computer Science",
-      detail: "2024 Graduate · CGPA 8.69",
+      detail: "Graduated with 8.69 CGPA",
     },
     {
       id: "focus",
